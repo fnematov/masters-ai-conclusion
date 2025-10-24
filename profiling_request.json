@@ -1,0 +1,68 @@
+{
+  "cognitive_profile": {
+    "strong_subjects": ["Math", "Programming", "Logic-based fields"],
+    "weak_subjects": ["Literature"],
+    "knowledge_level": "Upper-Intermediate",
+    "learning_speed": "Fast",
+    "memory_type": "Visual-Conceptual",
+    "thinking_style": "Analytical-Planner",
+    "learning_pattern": "Hands-on first, then theory refinement",
+    "error_handling_style": "Iterative self-correction",
+    "adaptability": "High when time allows; pragmatic under change",
+    "focus_pattern": "Burst attention, thrives on novelty",
+    "feedback_preference": "Direct and private"
+  },
+  "psychological_profile": {
+    "personality_type": "Phlegmatic-Sanguine blend",
+    "motivation_level": "High when progress visible",
+    "stress_tolerance": "Medium-High",
+    "social_preference": "Selective introvert",
+    "self_esteem": "Positive and grounded",
+    "emotional_awareness": "High",
+    "response_to_criticism": "Defensive then reflective",
+    "resilience_factor": "Faith and family support",
+    "outlook": "Pragmatic optimist",
+    "celebration_style": "Small, relational gatherings"
+  },
+  "learning_style": {
+    "preferred_format": ["Text", "Video", "Hands-on"],
+    "effective_time": ["Morning", "Night"],
+    "collaboration_preference": "Group settings outside home; solo at home",
+    "repetition_habit": "Rare; mostly before deadlines or when interest spikes",
+    "motivation_source": "Interest and visible progress",
+    "depth_preference": "Deep focus on few topics",
+    "environment_preference": "Music for work, silence for thinking",
+    "break_pattern": "Long breaks after milestones",
+    "progress_tracking_preference": "Enjoys visible progress tracking",
+    "communication_mode": "Verbal, visual, and practical examples"
+  },
+  "behavioral_data": {
+    "average_study_hours_per_week": 8,
+    "schedule_type": "Flexible and mood-dependent",
+    "focus_span_minutes": 10,
+    "progress_tracking": "None",
+    "error_correction_rate": 0.9,
+    "hint_tolerance": "Timing-dependent",
+    "question_types": ["clarification"],
+    "engagement_level": "High when novelty present",
+    "persistence_style": "Resilient but adaptive",
+    "session_pattern": "Prefers long sessions",
+    "distraction_resilience": "Strong"
+  },
+  "talent_and_direction": {
+    "aptitude_fields": ["Software Architecture", "Artificial Intelligence", "Programming"],
+    "consistent_progress_subjects": ["Software Design", "Programming", "AI-related fields"],
+    "supporting_strengths": ["Intuition", "Empathy", "Mechanical Reasoning"],
+    "motivation_drivers": ["Curiosity", "Visible Progress", "Team Collaboration"],
+    "teacher_feedback": "Learns fast, works fast, occasionally stubborn but focused",
+    "career_alignment": "AI Engineer / Software Architect",
+    "growth_orientation": "Building foundations for long-term expertise",
+    "work_preference": "Collaborative projects with visible impact",
+    "creative_expression": "Explores system design and practical innovation"
+  },
+  "profession": {
+    "title": "Software Developer",
+    "experience_years": 7,
+    "technologies": ["PHP", "Laravel", "Vue", "Java", "Python"]
+  }
+}
